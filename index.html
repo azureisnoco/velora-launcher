@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The official website and wiki for Velora.">
+
+  <title>Velora — Official Website</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">VELORA</a>
+
+    <button
+      class="menu-toggle"
+      id="menu-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="site-nav"
+    >
+      Menu
+    </button>
+
+    <nav id="site-nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#wiki">Wiki</a>
+      <a href="#download">Download</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO</p>
+        <h1>VELORA</h1>
+        <p class="hero-description">
+          Your world. Your adventure.
+        </p>
+
+        <div class="hero-buttons">
+          <a class="button button-primary" href="#about">Explore Velora</a>
+          <a class="button button-secondary" href="#wiki">Visit the Wiki</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">THE ADVENTURE</p>
+        <h2>What is Velora?</h2>
+      </div>
+
+      <div class="about-card">
+        <p>
+          Velora is a top-down multiplayer game in development.
+          Explore the world and share the adventure with other players.
+        </p>
+        <p>
+          The game is still growing, so expect the world and its features
+          to change as development continues!
+        </p>
+      </div>
+    </section>
+
+    <!-- Wiki -->
+    <section class="section wiki-section" id="wiki">
+      <div class="section-heading">
+        <p class="eyebrow">LEARN MORE</p>
+        <h2>Velora Wiki</h2>
+        <p>Welcome to the beginning of the Velora wiki.</p>
+      </div>
+
+      <div class="wiki-grid">
+        <article class="wiki-card">
+          <span class="card-icon" aria-hidden="true">🌍</span>
+          <h3>The World</h3>
+          <p>
+            Explore Velora’s world and discover the terrain around you.
+            More world details will be added here as the game develops.
+          </p>
+        </article>
+
+        <article class="wiki-card">
+          <span class="card-icon" aria-hidden="true">🌲</span>
+          <h3>World Objects</h3>
+          <p>
+            Trees, boulders, and buildings are being worked on.
+            More information about them is coming soon.
+          </p>
+        </article>
+
+        <article class="wiki-card">
+          <span class="card-icon" aria-hidden="true">👥</span>
+          <h3>Multiplayer</h3>
+          <p>
+            Velora is being developed as a multiplayer game.
+            Information about playing with others will be added here.
+          </p>
+        </article>
+
+        <article class="wiki-card">
+          <span class="card-icon" aria-hidden="true">🎮</span>
+          <h3>Controls</h3>
+          <p>
+            Use WASD to move and your mouse to face a direction.
+            More controls will be added here as they are developed.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Download -->
+    <section class="section" id="download">
+      <div class="download-card">
+        <p class="eyebrow">GET READY</p>
+        <h2>Play Velora</h2>
+        <p>
+          Velora is still in development. A launcher download will be
+          available here when it’s ready.
+        </p>
+        <span class="coming-soon">Coming soon</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Velora</p>
+    <p>Made for the adventure ahead.</p>
+  </footer>
+</body>
+</html>
