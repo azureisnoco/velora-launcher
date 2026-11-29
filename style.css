@@ -1,0 +1,298 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #eaf5eb;
+  background: #101a16;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+}
+
+/* Navigation */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 7%;
+  background: #15241d;
+  border-bottom: 1px solid #2c4939;
+}
+
+.logo {
+  color: #b5f2c6;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  gap: 28px;
+}
+
+nav a {
+  color: #d5e8d9;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #8de5a4;
+}
+
+.menu-toggle {
+  display: none;
+  padding: 8px 12px;
+  border: 1px solid #426b4f;
+  border-radius: 6px;
+  color: white;
+  background: #20382a;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* Hero */
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 500px;
+  padding: 80px 20px;
+  text-align: center;
+
+  /* Green fallback appears if banner.png isn't present. */
+  background-color: #274b35;
+  background-image:
+    linear-gradient(rgba(8, 20, 14, 0.55), rgba(8, 20, 14, 0.8)),
+    url("banner.png");
+  background-position: center;
+  background-size: cover;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: #95e8a9;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 64px;
+  letter-spacing: 10px;
+  line-height: 1.1;
+}
+
+.hero-description {
+  margin: 16px 0 28px;
+  font-size: 22px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 7px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.button-primary {
+  background: #47a963;
+  color: white;
+}
+
+.button-primary:hover {
+  background: #5bc477;
+}
+
+.button-secondary {
+  border: 1px solid #a9d9b2;
+  background: rgba(16, 26, 22, 0.6);
+  color: white;
+}
+
+.button-secondary:hover {
+  background: #294437;
+}
+
+/* Sections */
+
+.section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 75px 24px;
+  scroll-margin-top: 80px;
+}
+
+.section-heading {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.section-heading h2,
+.download-card h2 {
+  margin: 0 0 10px;
+  font-size: 34px;
+}
+
+.section-heading > p:last-child {
+  color: #b7cbbb;
+}
+
+.about-card,
+.wiki-card,
+.download-card {
+  border: 1px solid #345742;
+  border-radius: 12px;
+  background: #1b3024;
+}
+
+.about-card {
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 24px 28px;
+  text-align: center;
+}
+
+.about-card p:last-child {
+  margin-bottom: 0;
+}
+
+/* Wiki */
+
+.wiki-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.wiki-card {
+  padding: 24px;
+}
+
+.wiki-card h3 {
+  margin: 8px 0;
+  color: #b5f2c6;
+}
+
+.wiki-card p {
+  margin-bottom: 0;
+  color: #d0e1d3;
+}
+
+.card-icon {
+  font-size: 30px;
+}
+
+/* Download */
+
+.download-card {
+  padding: 45px 25px;
+  text-align: center;
+}
+
+.download-card p:not(.eyebrow) {
+  max-width: 550px;
+  margin: 12px auto 24px;
+  color: #d0e1d3;
+}
+
+.coming-soon {
+  display: inline-block;
+  padding: 11px 22px;
+  border: 1px solid #50745c;
+  border-radius: 7px;
+  color: #b7cbbb;
+  background: #263c2e;
+  font-weight: bold;
+}
+
+/* Footer */
+
+.site-footer {
+  padding: 25px 20px;
+  border-top: 1px solid #294437;
+  color: #9db5a4;
+  text-align: center;
+  font-size: 14px;
+}
+
+.site-footer p {
+  margin: 4px 0;
+}
+
+/* Smaller screens */
+
+@media (max-width: 650px) {
+  .site-header {
+    flex-wrap: wrap;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 0;
+    padding-top: 12px;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  nav a {
+    padding: 10px 0;
+  }
+
+  .hero {
+    min-height: 420px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+    letter-spacing: 6px;
+  }
+
+  .hero-description {
+    font-size: 18px;
+  }
+
+  .section {
+    padding: 55px 20px;
+  }
+
+  .wiki-grid {
+    grid-template-columns: 1fr;
+  }
+}
