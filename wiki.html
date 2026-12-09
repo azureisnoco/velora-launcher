@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    name="description"
+    content="Explore the official Velora wiki and learn about the game."
+  >
+
+  <title>Velora Wiki</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">VELORA</a>
+
+    <button
+      class="menu-toggle"
+      id="menu-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="site-nav"
+    >
+      Menu
+    </button>
+
+    <nav id="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="wiki.html">Wiki</a>
+      <a href="index.html#download">Download</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Wiki introduction -->
+    <section class="wiki-hero">
+      <div class="wiki-hero-content">
+        <p class="eyebrow">THE OFFICIAL GUIDE</p>
+        <h1>Velora Wiki</h1>
+        <p>
+          Your guide to the world of Velora, its controls, and the
+          adventure taking shape.
+        </p>
+        <a class="button button-secondary" href="index.html">
+          Back to Home
+        </a>
+      </div>
+    </section>
+
+    <div class="wiki-layout">
+      <!-- Contents -->
+      <aside class="wiki-contents">
+        <h2>On this page</h2>
+
+        <nav aria-label="Wiki contents">
+          <a href="#welcome">Welcome</a>
+          <a href="#getting-started">Getting Started</a>
+          <a href="#controls">Controls</a>
+          <a href="#world">The World</a>
+          <a href="#terrain">Terrain</a>
+          <a href="#objects">World Objects</a>
+          <a href="#buildings">Buildings</a>
+          <a href="#multiplayer">Multiplayer</a>
+          <a href="#launcher">The Launcher</a>
+          <a href="#faq">Frequently Asked Questions</a>
+          <a href="#development">Development</a>
+        </nav>
+      </aside>
+
+      <!-- Main wiki content -->
+      <div class="wiki-content">
+
+        <section class="wiki-article" id="welcome">
+          <p class="eyebrow">START HERE</p>
+          <h2>Welcome to Velora</h2>
+
+          <p>
+            Velora is a top-down multiplayer game in development.
+            This wiki is the place to learn about the game and follow
+            its features as they grow.
+          </p>
+
+          <div class="wiki-notice">
+            <strong>Development notice:</strong>
+            Velora is still being built. Features may change, and some
+            things described here are works in progress.
+          </div>
+        </section>
+
+        <section class="wiki-article" id="getting-started">
+          <p class="eyebrow">YOUR FIRST STEPS</p>
+          <h2>Getting Started</h2>
+
+          <p>
+            When Velora is ready to download, the launcher will include
+            the game. You’ll be able to open the launcher and press
+            <strong>PLAY</strong> to start.
+          </p>
+
+          <ol>
+            <li>Open the Velora launcher.</li>
+            <li>Choose any launcher settings you want to change.</li>
+            <li>Press <strong>PLAY</strong> to open the game.</li>
+            <li>Use the movement controls to explore the world.</li>
+          </ol>
+
+          <p class="wiki-muted">
+            A public download is not available yet.
+          </p>
+        </section>
+
+        <section class="wiki-article" id="controls">
+          <p class="eyebrow">LEARN TO PLAY</p>
+          <h2>Controls</h2>
+
+          <p>These are the current basic controls:</p>
+
+          <div class="wiki-table-wrap">
+            <table class="wiki-table">
+              <thead>
+                <tr>
+                  <th>Input</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><kbd>W</kbd></td>
+                  <td>Move up</td>
+                </tr>
+                <tr>
+                  <td><kbd>A</kbd></td>
+                  <td>Move left</td>
+                </tr>
+                <tr>
+                  <td><kbd>S</kbd></td>
+                  <td>Move down</td>
+                </tr>
+                <tr>
+                  <td><kbd>D</kbd></td>
+                  <td>Move right</td>
+                </tr>
+                <tr>
+                  <td>Mouse</td>
+                  <td>Face toward the cursor</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="wiki-muted">
+            Controls may change or expand during development.
+          </p>
+        </section>
+
+        <section class="wiki-article" id="world">
+          <p class="eyebrow">EXPLORE</p>
+          <h2>The World</h2>
+
+          <p>
+            Velora is viewed from above. As you move, the camera follows
+            your adventure and more of the world comes into view.
+          </p>
+
+          <h3>World generation</h3>
+          <p>
+            The world is generated in sections called <strong>chunks</strong>.
+            As you explore, chunks are reused to show terrain around
+            your current position.
+          </p>
+
+          <h3>World seeds</h3>
+          <p>
+            A world seed helps determine how the generated world looks.
+            Shared seeds for multiplayer rooms are still being worked on.
+          </p>
+        </section>
+
+        <section class="wiki-article" id="terrain">
+          <p class="eyebrow">THE LANDSCAPE</p>
+          <h2>Terrain</h2>
+
+          <p>
+            Velora’s current world contains different colored terrain,
+            including grass, sand, and water. The terrain is generated
+            from tiles as you explore.
+          </p>
+
+          <div class="wiki-feature-grid">
+            <div class="wiki-feature">
+              <h3>🌿 Grass</h3>
+              <p>Green areas form part of the landscape.</p>
+            </div>
+
+            <div class="wiki-feature">
+              <h3>🏖️ Sand</h3>
+              <p>Light-colored tiles add variety to the world.</p>
+            </div>
+
+            <div class="wiki-feature">
+              <h3>💧 Water</h3>
+              <p>Blue tiles represent water in the current terrain.</p>
+            </div>
+          </div>
+
+          <p class="wiki-muted">
+            Terrain appearance and behavior may change as the world
+            generation improves.
+          </p>
+        </section>
+
+        <section class="wiki-article" id="objects">
+          <p class="eyebrow">AROUND THE WORLD</p>
+          <h2>World Objects</h2>
+
+          <p>
+            Objects are being added to make the world feel more alive.
+            Their positions are generated as you explore, and the same
+            positions can reappear when you return.
+          </p>
+
+          <div class="wiki-feature-grid">
+            <div class="wiki-feature">
+              <h3>🌲 Trees</h3>
+              <p>
+                Trees are part of the current object-generation tests.
+              </p>
+            </div>
+
+            <div class="wiki-feature">
+              <h3>🪨 Boulders</h3>
+              <p>
+                Boulders add rocky details to the landscape.
+              </p>
+            </div>
+          </div>
+
+          <div class="wiki-notice">
+            Object placement is still being developed. Objects may
+            currently appear in places that will be improved later,
+            such as on water.
+          </div>
+
+          <p>
+            Gathering, pickups, and collisions are not yet documented
+            as finished features.
+          </p>
+        </section>
+
+        <section class="wiki-article" id="buildings">
+          <p class="eyebrow">PLACES TO DISCOVER</p>
+          <h2>Buildings</h2>
+
+          <p>
+            Buildings and shelters are being explored as part of
+            Velora’s world. A wooden shelter design has been created
+            for testing.
+          </p>
+
+          <p>
+            How buildings will appear and what players can do with them
+            is still being decided. Check back as development continues!
+          </p>
+        </section>
+
+        <section class="wiki-article" id="multiplayer">
+          <p class="eyebROW">PLAY TOGETHER</p>
+          <h2>Multiplayer</h2>
+
+          <p>
+            Velora is being developed with multiplayer in mind. Players
+            can choose usernames and rooms in the current project.
+          </p>
+
+          <div class="wiki-notice">
+            <strong>Work in progress:</strong> Multiplayer visibility
+            between players is still being investigated and may not work
+            correctly yet.
+          </div>
+
+          <h3>Rooms</h3>
+          <p>
+            Rooms are intended to help players connect with others.
+            More details about joining and sharing worlds will be added
+            once those features are ready.
+          </p>
+
+          <h3>Usernames</h3>
+          <p>
+            Players can choose a username in the game. The current game
+            also has local username saving.
+          </p>
+        </section>
+
+        <section class="wiki-article" id="launcher">
+          <p class="eyebrow">OPENING VELORA</p>
+          <h2>The Launcher</h2>
+
+          <p>
+            The Velora launcher opens the game and lets you choose how
+            its window behaves. Launcher settings are saved locally.
+          </p>
+
+          <h3>Available settings</h3>
+          <ul>
+            <li><strong>Fullscreen:</strong> open the game in fullscreen.</li>
+            <li>
+              <strong>Hide launcher while playing:</strong> hide the
+              launcher until the game closes.
+            </li>
+            <li><strong>Game window size:</strong> choose a window size.</li>
+            <li><strong>Resizable:</strong> allow resizing the game window.</li>
+            <li><strong>Always on top:</strong> keep the game above other windows.</li>
+            <li><strong>Mute game:</strong> turn off the game’s audio.</li>
+            <li><strong>Hide menu bar:</strong> hide the game window’s menu bar.</li>
+          </ul>
+
+          <p>
+            Settings apply the next time the game is launched.
+            Fullscreen overrides the selected window size.
+          </p>
+
+          <h3>Downloads</h3>
+          <p>
+            The planned download is a ZIP containing the launcher and
+            game together. Updates are not built into the launcher;
+            future versions would be downloaded separately.
+          </p>
+        </section>
+
+        <section class="wiki-article" id="faq">
+          <p class="eyebrow">QUESTIONS</p>
+          <h2>Frequently Asked Questions</h2>
+
+          <div class="wiki-question">
+            <h3>Is Velora available to download?</h3>
+            <p>
+              Not yet. The download section on the home page will be
+              updated when a public build is ready.
+            </p>
+          </div>
+
+          <div class="wiki-question">
+            <h3>Can I play with friends?</h3>
+            <p>
+              Multiplayer is being developed, but player visibility
+              between tabs is still being investigated.
+            </p>
+          </div>
+
+          <div class="wiki-question">
+            <h3>Will the game change?</h3>
+            <p>
+              Yes! Velora is in development, so features, controls,
+              and the world may change.
+            </p>
+          </div>
+
+          <div class="wiki-question">
+            <h3>Does the launcher download game updates?</h3>
+            <p>
+              No. The current plan is to distribute the launcher and
+              game together as a download.
+            </p>
+          </div>
+        </section>
+
+        <section class="wiki-article" id="development">
+          <p class="eyebrow">THE ROAD AHEAD</p>
+          <h2>Development</h2>
+
+          <p>
+            Velora is growing one step at a time. Some areas being
+            worked on or considered include:
+          </p>
+
+          <ul>
+            <li>Improving world and object generation.</li>
+            <li>Keeping objects out of unsuitable terrain.</li>
+            <li>Investigating multiplayer player visibility.</li>
+            <li>Exploring buildings and shelters.</li>
+            <li>Expanding this wiki as features are completed.</li>
+          </ul>
+
+          <p class="wiki-muted">
+            These are development goals, not promises or release dates.
+          </p>
+
+          <a class="button button-primary" href="index.html">
+            Return to Home
+          </a>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Velora</p>
+    <p>Made for the adventure ahead.</p>
+  </footer>
+</body>
+</html>
